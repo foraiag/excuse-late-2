@@ -6,9 +6,9 @@ output/ directory when /output is not writable.
 """
 import os
 
-# Three beats, no traffic/alarm/cat: the shortcut felt shorter, the map
-# disagreed, and the bakery's placement was pure coincidence. Honest.
-LINE = "Sorry I'm late: my shortcut was emotionally shorter, geographically a betrayal, and conveniently next to a bakery."
+# No traffic/alarm/cat: the reflection looked exhausted, so it got
+# a rain check in person. Honest, in its way.
+LINE = "Sorry I'm late: I caught my reflection looking exhausted, so I went back upstairs to tell it we'd talk later."
 
 
 def main() -> None:
